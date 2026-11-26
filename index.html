@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="株 STATSは、日本株の売買・配当・払出しを記録し、損益や資産の推移を振り返るiPhoneアプリです。使い方とお問い合わせはこちら。">
+  <title>株 取引利益記録＆分析｜KABU Stats – 使い方とサポート</title>
+  <style>
+    :root { color-scheme: light dark; --bg: #f2f6f5; --card: #fff; --text: #10283a; --muted: #435c68; --line: #cbdad8; --link: #006655; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.8 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; overflow-wrap: anywhere; }
+    .hero { background: #102344; color: #fff; padding: clamp(2.5rem, 9vw, 6rem) 1.25rem; }
+    .wrap { width: min(100%, 48rem); margin-inline: auto; }
+    .hero h1 { margin: 0; font-size: clamp(2.7rem, 9vw, 5rem); letter-spacing: -.04em; line-height: 1.12; }
+    .hero p { margin: 1rem 0 0; max-width: 38rem; color: #ddf5ed; font-size: clamp(1.05rem, 2.8vw, 1.25rem); }
+    main { padding: 1.25rem 1.25rem 2.5rem; }
+    section { margin-top: 1rem; padding: clamp(1rem, 4vw, 1.6rem); border: 1px solid var(--line); border-radius: 1rem; background: var(--card); }
+    h2 { margin: 0 0 .75rem; font-size: 1.25rem; }
+    p { margin: .6rem 0; }
+    p:last-child { margin-bottom: 0; }
+    ul, ol { margin: .5rem 0 0; padding-inline-start: 1.4rem; }
+    li + li { margin-top: .4rem; }
+    a { color: var(--link); text-underline-offset: .18em; }
+    a:focus-visible { outline: 3px solid var(--link); outline-offset: 4px; border-radius: 2px; }
+    footer { padding: 0 1.25rem 2rem; color: var(--muted); }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #0c1623; --card: #142338; --text: #f1f6fa; --muted: #b9c9d5; --line: #40546a; --link: #85f0cd; }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="wrap">
+      <h1>株 STATS</h1>
+      <p>日本株の売買・配当・払出しを記録し、口座ごとの利益残高や、月別の損益・資産の推移を振り返るiPhoneアプリです。</p>
+    </div>
+  </header>
+  <main>
+    <div class="wrap">
+      <section aria-labelledby="features">
+        <h2 id="features">主な機能</h2>
+        <ul>
+          <li>取引通帳に買付・売却を、利益通帳に配当金・払出しを記録</li>
+          <li>最大3口座を登録し、個別口座または全口座合計で損益・資金推移を確認</li>
+          <li>保有株を取得日ごとに管理し、売却時の損益をシミュレーション</li>
+          <li>過去の明細をCSVで取り込み、記録をJSONでバックアップ・復元</li>
+        </ul>
+      </section>
+      <section aria-labelledby="setup">
+        <h2 id="setup">はじめて使うとき</h2>
+        <ol>
+          <li>アプリの「設定 → 口座登録」で、記録に使う口座を追加します。</li>
+          <li>「設定 → 銘柄登録」で、<a href="https://www.jpx.co.jp/markets/statistics-equities/misc/01.html">JPXの東証上場銘柄一覧</a>を取り込みます。</li>
+          <li>ホームの「売買登録」または「通帳登録」から明細を入力します。CSVを使う場合は「設定 → CSV取り込み」で入力例つきのひな形を保存できます。</li>
+        </ol>
+        <p>保有株の評価額には、アプリに登録した現在値を使います。機種変更の前には「設定 → バックアップの作成」でファイルを保存してください。</p>
+      </section>
+      <section aria-labelledby="support">
+        <h2 id="support">お問い合わせ</h2>
+        <p>使い方の質問、不具合、機能のご要望は、開発者 SHINOBU MURAI へメールでお知らせください。</p>
+        <p><a href="mailto:13.the.shinomaru@gmail.com?subject=%E6%A0%AA%20STATS%20%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">13.the.shinomaru@gmail.com</a></p>
+        <p>不具合のご連絡には、アプリのバージョン、iPhoneの機種、iOSのバージョン、問題が起きたときの操作を添えてください。口座番号や実際の取引明細などは添付せずにお送りください。</p>
+      </section>
+    </div>
+  </main>
+  <footer><div class="wrap"><a href="privacy.html">プライバシーポリシー</a></div></footer>
+</body>
+</html>
